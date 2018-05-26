@@ -32,4 +32,7 @@ With a set of partitions, we can add filesystems where desired:
 ## In MobaXterm
 
 In MobaXterm `cd /mnt/gentoo` and use the freeby `sftp` session to beam the stage3 and portage snapshot .xz files over to /mnt/gentoo. Make sure you're in /mnt/gentoo; the filesystem root / is still the LiveCD, and unpacking stage3 there will not advance our cause.
+
+The filesystem tree navigation on the VM is straightforward. When `pwd` is `/mnt/gentoo` the up arrow (3rd from left) opens a file picker to locate the .xz files to push.
+
 ![sftp](https://github.com/smitty1eGH/gn2vbox/blob/master/images/vbox8.PNG)
