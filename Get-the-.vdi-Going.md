@@ -2,12 +2,12 @@ At this point, we have an SSH login to a LiveCD image running in RAM, and a .vdi
 
 The bottom layer of all is, of course, the partitions. If you like the default handbook partitioning, and we do, accept it by pasting this unreadable block of code into your MobaXterm:
 
-`P1='o\nn\np\n1\n\n+2m\nt\n4\n'        #bios
+`P1='o\nn\np\n1\n\n+2m\nt\n4\n'        #bios`
 
-P2='n\np\n2\n\n+128m\na\n2\n'        #boot
+`P2='n\np\n2\n\n+128m\na\n2\n'        #boot`
 
-P3='n\np\n3\n\n+512m\nt\n3\n82\n'  #swap
+`P3='n\np\n3\n\n+512m\nt\n3\n82\n'  #swap`
 
-P4='n\np\n4\n\n\nw\nq\n'                  #root
+`P4='n\np\n4\n\n\nw\nq\n'                  #root`
 
-echo -e ${P1}${P2}${P3}${P4} | fdisk /dev/sda` 
+`echo -e ${P1}${P2}${P3}${P4} | fdisk /dev/sda` 
