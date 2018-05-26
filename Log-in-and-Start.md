@@ -7,5 +7,4 @@ Your address will vary; it looks like I get in with `ssh root@192.168.1.231` and
 > Now, it goes without saying that `passwd` for root is strictly for instructional purposes only, and must never be so stupidly set on anything that is near customer-facing. Seriously.
 Pasting that into MobaXterm, I see:
 
-![moba](https://github.com/smityeGH/gn2vbox/blob/master/images/vbox6.PNG)
- 
+![moba](https://github.com/smityeGH/gn2vbox/blob/master/images/vbox6.PNG) 
