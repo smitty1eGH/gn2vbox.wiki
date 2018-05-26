@@ -1,1 +1,1 @@
-Welcome to the gn2vbox wiki!
+* [Ingredients](https://github.com/smitty1eGH/gn2vbox/wiki/Ingredients)
