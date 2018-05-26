@@ -17,6 +17,12 @@ I use a 1Tb external drive for these experiments, but ~64Gb of local storage sho
 Carve out a folder with enough room both to take the downloadables, and manage the storage folder for the bootable project.
 
 ## 5. Project downloadables
+For this project, we need to acquire and verify three files:
+* An .iso to boot into for a command prompt
+* A stage3 .tar.xz to become the new filesystem/initial toolchain
+* A portage snapshot to build our profile
+
+![manifest](https://github.com/smitty1eGH/gn2vbox/blob/master/images/manifest.PNG)
 From your [nearest mirror](https://www.gentoo.org/downloads/mirrors/), I use [Delaware](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/) and choose [hardend+minimal-nomultilib](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/current-stage4-amd64-hardened%2bminimal-nomultilib/)
 
 I obtained
