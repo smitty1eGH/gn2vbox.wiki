@@ -16,5 +16,5 @@ Important to ensure all of the Gentoo materials arrive intact.
 I use a 1Tb external drive for these experiments, but ~64Gb of local storage should be acceptable.
 Carve out a folder with enough room both to take the downloadables, and manage the storage folder for the bootable project.
 
-## Downloadables
-* From your [nearest mirror](https://www.gentoo.org/downloads/mirrors/), I use [Delaware](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/)
+## 5. Project downloadables
+* From your [nearest mirror](https://www.gentoo.org/downloads/mirrors/), I use [Delaware](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/) and choose [hardend+minimal-nomultilib](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/current-stage4-amd64-hardened%2bminimal-nomultilib/)
