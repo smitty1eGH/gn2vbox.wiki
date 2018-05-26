@@ -1,6 +1,9 @@
+# Begin installation on the .vdi
 At this point, we have an SSH login to a LiveCD image running in RAM, and a .vdi file to target therewith.
 
 The bottom layer of all is, of course, the partitions. If you like the default handbook partitioning, and we do, accept it by pasting this unreadable block of code into your MobaXterm. We are making a set of variables, one per partition, that represent the menu choices used by fdisk, and then using `echo -e` to feed them to fdisk:
+
+## Partitioning
 
 `P1='o\nn\np\n1\n\n+2m\nt\n4\n'        #bios`
 
@@ -11,3 +14,17 @@ The bottom layer of all is, of course, the partitions. If you like the default h
 `P4='n\np\n4\n\n\nw\nq\n'              #root`
 
 `echo -e ${P1}${P2}${P3}${P4} | fdisk /dev/sda` 
+
+## Filesystems
+
+With a set of partitions, we can add filesystems where desired:
+
+`mkfs.ext2 /dev/sda2`
+
+`mkswap /dev/sda3`
+
+`mkfs.ext4 /dev/sda4`
+
+`swapon /dev/sda3`
+
+`mount /dev/sda4 /mnt/gentoo`
