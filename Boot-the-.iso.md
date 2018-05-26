@@ -14,5 +14,12 @@ If your DHCP does not support granting IP addresses to guests, then refer to the
 ![vbox3](https://github.com/smitty1eGH/gn2vbox/blob/master/images/vbox3.PNG)
 ![vbox4](https://github.com/smitty1eGH/gn2vbox/blob/master/images/vbox4.PNG)
 
-
 ## Boot the VM 
+This is one of the only time-sensitive, manually accomplished pieces of the project.
+
+Once you start the VM in the VirtualBox interface, a dumb (no-paste) boot loader terminal pops up.
+Your task is to start typing:
+
+`gentoo passwd=passwd dosshd nox noload=ipv6`
+
+within a couple of seconds, or the BIOS will roll past the .iso to the (currently) un-bootable .vdi.
