@@ -29,7 +29,7 @@ I obtained
 * stage3-amd64-hardened+nomultilib-20180524T214502Z.tar.xz
 * stage3-amd64-hardened+nomultilib-20180524T214502Z.tar.xz.DIGESTS.asc
 
-### Verification
+### Verification example using stage 3
 We will use the second, tiny file to validate the first
 ![verification](https://github.com/smitty1eGH/gn2vbox/blob/master/images/verify.PNG)
 Here we've got File Explorer opened to show where we put the objects.
@@ -40,9 +40,8 @@ We right click and open the DIGESTS.asc file in, say, Wordpad. We will copy out 
 ![check](https://github.com/smitty1eGH/gn2vbox/blob/master/images/check.PNG)
 While here obtain the portage snapshot and MD5 file:
 
-### Repeat with portage snapshot:
+### Repeat with portage snapshot and .iso:
 *[portage](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz)
-
 *[md5](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz.md5sum)
 
 The goodness of obtaining all the ingredients at once is that we can check them all and push them to the project without having to pull them at the command line inside the project (an admittedly tiny win).
