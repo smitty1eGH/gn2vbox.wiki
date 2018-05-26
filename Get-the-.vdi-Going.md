@@ -1,7 +1,7 @@
 # Begin installation on the .vdi
-At this point, we have an SSH login to a LiveCD image running in RAM, and a .vdi file to target therewith.
+At this point, we have an SSH login to a LiveCD image running in RAM, and a .vdi file to target therewith. We are going to partition it, add filesystems to the partitions, and mount those filesystems against the /mnt/gentoo point in the LiveCD filesystem.
 
-The bottom layer of all is, of course, the partitions. If you like the default handbook partitioning, and we do, accept it by pasting this unreadable block of code into your MobaXterm. We are making a set of variables, one per partition, that represent the menu choices used by fdisk, and then using `echo -e` to feed them to fdisk:
+The bottom layer of all block storage systems is, of course, partitions. If you like the default handbook partitioning, and we do, accept it by pasting this unreadable block of code into your MobaXterm. We are making a set of variables, one per partition, that represent the menu choices used by fdisk, and then using `echo -e` to feed them to fdisk:
 
 ## Partitioning
 
