@@ -17,14 +17,18 @@ I use a 1Tb external drive for these experiments, but ~64Gb of local storage sho
 Carve out a folder with enough room both to take the downloadables, and manage the storage folder for the bootable project.
 
 ## 5. Project downloadables
-* From your [nearest mirror](https://www.gentoo.org/downloads/mirrors/), I use [Delaware](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/) and choose [hardend+minimal-nomultilib](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/current-stage4-amd64-hardened%2bminimal-nomultilib/)
+From your [nearest mirror](https://www.gentoo.org/downloads/mirrors/), I use [Delaware](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/) and choose [hardend+minimal-nomultilib](http://mirror.lug.udel.edu/pub/gentoo/releases/amd64/autobuilds/current-stage4-amd64-hardened%2bminimal-nomultilib/)
+
 I obtained
 * stage3-amd64-hardened+nomultilib-20180524T214502Z.tar.xz
 * stage3-amd64-hardened+nomultilib-20180524T214502Z.tar.xz.DIGESTS.asc
+
 We will use the second, tiny file to validate the first
 
 While here obtain the portage snapshot and MD5 file:
+
 *[portage](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz)
+
 *[md5](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz.md5sum)
 
 The goodness of obtaining all the ingredients at once is that we can check them all and push them to the project without having to pull them at the command line inside the project (an admittedly tiny win).
