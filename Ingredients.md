@@ -25,6 +25,8 @@ I obtained
 
 We will use the second, tiny file to validate the first
 
+
+
 While here obtain the portage snapshot and MD5 file:
 
 *[portage](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz)
