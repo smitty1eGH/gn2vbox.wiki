@@ -25,8 +25,12 @@ I obtained
 
 We will use the second, tiny file to validate the first
 ![verification](https://github.com/smitty1eGH/gn2vbox/blob/master/images/verify.PNG)
-
-
+Here we've got File Explorer opened to show where we put the objects.
+We use the MD5 utility Browse button to find our .tar.xz file. The digests are calculated automatically.
+We right click and open the DIGESTS.asc file in, say, Wordpad. We will copy out the correct digest (CTRL+C)
+![digests](https://github.com/smitty1eGH/gn2vbox/blob/master/images/DIGESTS.asc.PNG) 
+. . .and paste it into the Hash box at the bottom of the MD5 utility:
+![check](https://github.com/smitty1eGH/gn2vbox/blob/master/images/check.PNG)
 While here obtain the portage snapshot and MD5 file:
 
 *[portage](http://mirror.lug.udel.edu/pub/gentoo/snapshots/portage-latest.tar.xz)
