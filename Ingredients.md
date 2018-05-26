@@ -24,7 +24,7 @@ I obtained
 * stage3-amd64-hardened+nomultilib-20180524T214502Z.tar.xz.DIGESTS.asc
 
 We will use the second, tiny file to validate the first
-
+![verification](https://github.com/smitty1eGH/gn2vbox/blob/master/images/verify.PNG)
 
 
 While here obtain the portage snapshot and MD5 file:
