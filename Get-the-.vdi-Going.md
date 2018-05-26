@@ -28,3 +28,7 @@ With a set of partitions, we can add filesystems where desired:
 `swapon /dev/sda3`
 
 `mount /dev/sda4 /mnt/gentoo`
+
+## In MobaXterm
+
+In MobaXterm `cd /mnt/gentoo` and use the freeby `sftp` session to beam the stage3 and portage snapshot .xz files over to /mnt/gentoo. Make sure you're in /mnt/gentoo; the filesystem root / is still the LiveCD, and unpacking stage3 there will not advance our cause.
