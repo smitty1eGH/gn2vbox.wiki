@@ -29,4 +29,5 @@ You can boot from the .iso, and do this from now on to reenter the new environme
 
 `export PS1="(chroot) ${PS1}"`
 ***
+## unpack the portage tarball
 
