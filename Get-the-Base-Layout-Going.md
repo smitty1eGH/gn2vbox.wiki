@@ -6,7 +6,10 @@ tar xpf stage3-*.tar.xz --xattrs-include='*.*' --numeric-owner
 
 ## Set up config files
 
-The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`. To do this, we have to do something about `bash` variables, which do not survive the pasting cleanly.
+The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`. To do this, we have to do something about `bash` variables, which do not survive the pasting cleanly. Hence the slight absurdity of setting a variable equal to itself ahead of `cat`.
+
+***
+
 
 `CXXFLAGS='${CXXFLAGS}'`
 
@@ -27,3 +30,5 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 `MAKEOPTS="-j2"`
 
 `EOF`
+
+***
