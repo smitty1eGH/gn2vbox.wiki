@@ -4,4 +4,8 @@ This command takes a couple of minutes, especially if you want to add `v` to the
 
 tar xpf stage3-*.tar.xz --xattrs-include='*.*' --numeric-owner
 
+## Set up config files
+
+The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`.
+
 nano -w /mnt/gentoo/etc/portage/make.conf
