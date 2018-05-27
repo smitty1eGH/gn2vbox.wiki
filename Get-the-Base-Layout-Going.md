@@ -33,7 +33,7 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 `EOF`
 
 ***
-### repos.conf/ and gentoo.conf
+### gentoo.conf
 
 `mirrorselect -i -o >> /mnt/gentoo/etc/portage/make.conf`
 
