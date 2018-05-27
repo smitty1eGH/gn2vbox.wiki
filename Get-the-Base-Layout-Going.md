@@ -6,13 +6,15 @@ tar xpf stage3-*.tar.xz --xattrs-include='*.*' --numeric-owner
 
 ## Set up config files
 
-The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`.
+The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`. To do this, we have to do something about `bash` variables, which do not survive the pasting cleanly.
+
+`CXXFLAGS='${CXXFLAGS}'`
 
 `cat <<EOF > /mnt/gentoo/etc/portage/make.conf`
 
-`CFLAGS="-march=native -O2 -pipe"`
+`CFLAGS="${CXXFLAGS}"`
 
-`CXXFLAGS="${{CFLAGS}}"`
+`CXXFLAGS="-march=native -O2 -pipe"`
 
 `PORTDIR="/usr/portage"`
 
