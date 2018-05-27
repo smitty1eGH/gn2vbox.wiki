@@ -1,6 +1,6 @@
 # IF INTERRUPTED
 
-You can boot from the .iso, and do this from now on to reenter the new environment:
+You can boot from the .iso, and do this from now on to reenter the new environment. The rest of this page after the HR is not needful:
 
 `swapon /dev/sda3`
 
@@ -21,7 +21,7 @@ You can boot from the .iso, and do this from now on to reenter the new environme
 `mount /dev/sda2 /mnt/gentoo/boot`
 
 ***
-## chroot onnce the directory tree is fully populated.
+## chroot once the directory tree is fully populated.
 
 `chroot /mnt/gentoo /bin/bash`
 
@@ -29,3 +29,4 @@ You can boot from the .iso, and do this from now on to reenter the new environme
 
 `export PS1="(chroot) ${PS1}"`
 ***
+
