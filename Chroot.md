@@ -21,3 +21,11 @@ You can boot from the .iso, and do this from now on to reenter the new environme
 `mount /dev/sda2 /mnt/gentoo/boot`
 
 ***
+## chroot onnce the directory tree is fully populated.
+
+`chroot /mnt/gentoo /bin/bash`
+
+`source /etc/profile`
+
+`export PS1="(chroot) ${PS1}"`
+***
