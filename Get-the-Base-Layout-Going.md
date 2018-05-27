@@ -22,6 +22,15 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 `cp --dereference /etc/resolv.conf /mnt/gentoo/etc/`
 
 ***
+`mirrorselect -i -o >> /mnt/gentoo/etc/portage/make.conf`
+
+`mkdir --parents /mnt/gentoo/etc/portage/repos.conf`
+
+`cp /mnt/gentoo/usr/share/portage/config/repos.conf /mnt/gentoo/etc/portage/repos.conf/gentoo.conf`
+
+`cp --dereference /etc/resolv.conf /mnt/gentoo/etc/`
+
+***
 `CXXFLAGS='${CXXFLAGS}'`
 
 `cat <<EOF > /mnt/gentoo/etc/portage/make.conf`
