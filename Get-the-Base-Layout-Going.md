@@ -12,7 +12,7 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 
 `CFLAGS="-march=native -O2 -pipe"`
 
-`CXXFLAGS="$\{CFLAGS\}"`
+`CXXFLAGS="${{CFLAGS}}"`
 
 `PORTDIR="/usr/portage"`
 
