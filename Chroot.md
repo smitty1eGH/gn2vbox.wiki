@@ -31,6 +31,10 @@ You can boot from the .iso, and do this from now on to reenter the new environme
 ***
 ## unpack the portage tarball
 
+`cd /`
+ 
 `tar xf portage-latest.tar.xz -C /usr/portage`
+
+`rmv -f portage-latest.tar.xz`
 
 `emerge --sync`
