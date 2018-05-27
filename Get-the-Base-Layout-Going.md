@@ -9,9 +9,7 @@ tar xpf stage3-*.tar.xz --xattrs-include='*.*' --numeric-owner
 The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat` scratch fever, instead of `nano`.
 
 `cat <<EOF > /mnt/gentoo/etc/portage/make.conf`
-
 `CFLAGS="-march=native -O2 -pipe"`
-
 `CXXFLAGS="${CFLAGS}"`
 
 `PORTDIR="/usr/portage"`
