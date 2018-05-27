@@ -35,7 +35,7 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 ***
 ### gentoo.conf
 
-`mirrorselect -i -o >> /mnt/gentoo/etc/portage/make.conf`
+`mirrorselect -D -R 'North America' -s3 -o >> /mnt/gentoo/etc/portage/make.conf`
 
 `mkdir --parents /mnt/gentoo/etc/portage/repos.conf`
 
