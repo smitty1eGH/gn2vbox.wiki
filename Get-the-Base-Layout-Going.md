@@ -12,9 +12,9 @@ The Gentoo Handbook breaks these down in detail. We're going to enjoy some `cat`
 
 `cat <<EOF > /mnt/gentoo/etc/portage/make.conf`
 
-`CFLAGS="${CXXFLAGS}"`
+`CFLAGS="-march=native -O2 -pipe"`
 
-`CXXFLAGS="-march=native -O2 -pipe"`
+`CXXFLAGS="${CXXFLAGS}"`
 
 `PORTDIR="/usr/portage"`
 
