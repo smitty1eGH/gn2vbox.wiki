@@ -38,7 +38,9 @@
 
 `cd /usr/src/linux`
 
-`cat <<EOF > .config` 
+#### #Upload .config
+
+`cat <<EOF > /etc/modules.d/modules.conf` 
 
 `modules="e1000"`
 
