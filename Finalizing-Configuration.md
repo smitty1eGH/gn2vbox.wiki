@@ -66,3 +66,15 @@
 `grub-install /dev/sda`
 
 `grub-mkconfig -o /boot/grub/grub.cfg`
+***
+### eject
+
+`exit`
+
+`cd`
+
+`umount -l /mnt/gentoo/dev{/shm,/pts,}`
+
+`umount -R /mnt/gentoo`
+
+`reboot`
