@@ -29,6 +29,10 @@
 
 `eselect profile set 22`
 
+#### #You have to set passwd to something reasonable.
+
+`passwd`
+
 #### #This step generated ~17 updates, and takes upwards of 6 hours to complete
 
 `emerge --ask --update --deep --newuse @world`
