@@ -77,4 +77,6 @@
 
 `umount -R /mnt/gentoo`
 
-`reboot`
+`shutdown`
+
+### #back in the VirtualBox interface, you need to eject the .iso from the CD drive so that the VM doesn't reboot that.
