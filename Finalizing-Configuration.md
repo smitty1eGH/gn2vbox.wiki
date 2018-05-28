@@ -12,6 +12,8 @@
 
 `emerge --config sys-libs/timezone-data`
 
+`make install`
+
 ***
 ## Network and profile configuration
 
