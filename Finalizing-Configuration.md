@@ -25,7 +25,7 @@
 
 `ln -s net.lo net.enp0s3`
 
-`rc-update add net.eth0 default`
+`rc-update add net.enp0s3 default`
 
 `eselect profile set 22`
 
