@@ -16,3 +16,16 @@
 ## Network configuration
 
 `echo 'hostname="gn2vbox"' > /etc/hostname`
+
+`echo 'config_enp0s3="dhcp"' /etc/conf.d/net`
+
+`cd /etc/init.d`
+
+`ln -s net.lo net.enp0s3`
+
+`rc-update add net.eth0 default`
+
+***
+## Kernel
+
+`emerge sys-kernel/gentoo-sources`
