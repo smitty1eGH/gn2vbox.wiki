@@ -10,12 +10,10 @@
 
 `echo "America/New_York" > /etc/timezone`
 
-  # This step generated ~17 updates, and takes upwards of 6 hours to complete
-
 `emerge --config sys-libs/timezone-data`
 
 ***
-## Network configuration
+## Network and profile configuration
 
 `echo 'hostname="gn2vbox"' > /etc/hostname`
 
@@ -28,6 +26,8 @@
 `rc-update add net.eth0 default`
 
 `eselect profile set 22`
+
+#### #This step generated ~17 updates, and takes upwards of 6 hours to complete
 
 `emerge --ask --update --deep --newuse @world`
 
