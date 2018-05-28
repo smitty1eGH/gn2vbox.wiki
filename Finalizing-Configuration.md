@@ -25,6 +25,10 @@
 
 `rc-update add net.eth0 default`
 
+`eselect profile set 22`
+
+`emerge --ask --update --deep --newuse @world`
+
 ***
 ## Kernel
 
