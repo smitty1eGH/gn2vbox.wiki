@@ -36,7 +36,7 @@
 ***
 ## Kernel
 
-`emerge sys-kernel/gentoo-sources sys-apps/pciutils`
+`emerge sys-kernel/gentoo-sources sys-apps/pciutils sys-boot/grub:2`
 
 `cd /usr/src/linux`
 
