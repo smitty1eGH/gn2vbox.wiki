@@ -44,6 +44,8 @@
 
 `make && make modules_install`
 
+`make install`
+
 `cat <<EOF > /etc/conf.d/modules` 
 
 `modules="e1000"`
