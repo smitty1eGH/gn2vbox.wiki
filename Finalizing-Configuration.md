@@ -10,7 +10,7 @@
 
 `echo "America/New_York" > /etc/timezone`
 
-### This step generated ~17 updates, and started at 2145, ended 
+  # This step generated ~17 updates, and takes upwards of 6 hours to complete
 
 `emerge --config sys-libs/timezone-data`
 
