@@ -34,4 +34,21 @@
 ***
 ## Kernel
 
-`emerge sys-kernel/gentoo-sources`
+`emerge sys-kernel/gentoo-sources sys-apps/pciutils`
+
+`cd /usr/src/linux`
+
+`cat <<EOF > .config` 
+
+`modules="e1000"`
+
+`modules="snd_hda_intel"`
+
+`modules="ohci_pci"`
+
+`modules="ehci_pci"`
+
+`modules="ahci"`
+
+`EOF`
+
