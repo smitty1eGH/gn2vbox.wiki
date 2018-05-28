@@ -40,7 +40,9 @@
 
 #### #Upload .config
 
-`cat <<EOF > /etc/modules.d/modules.conf` 
+`make && make modules_install`
+
+`cat <<EOF > /etc/conf.d/modules` 
 
 `modules="e1000"`
 
