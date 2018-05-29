@@ -42,6 +42,8 @@
 
 `rc-update add net.enp0s3 default`
 
+`rc-update add sshd default`
+
 `eselect profile set 22`
 
 #### #You have to set passwd to something reasonable.
