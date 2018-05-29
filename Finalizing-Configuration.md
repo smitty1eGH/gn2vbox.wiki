@@ -34,7 +34,9 @@
 
 `echo 'hostname="gn2vbox"' > /etc/hostname`
 
-`echo 'config_enp0s3="dhcp"' /etc/conf.d/net`
+`echo 'config_enp0s3="dhcp"' > /etc/conf.d/net`
+
+`echo 'dhcpcd_enp0s3="-4 -t 10""'  >> /etc/conf.d/net`
 
 `cd /etc/init.d`
 
